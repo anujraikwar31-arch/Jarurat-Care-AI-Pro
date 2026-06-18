@@ -1,0 +1,339 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fc;
+    font-family:'Segoe UI',sans-serif;
+    transition:0.5s;
+}
+
+
+/* Loader */
+
+#loader{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    background:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.spinner{
+    width:70px;
+    height:70px;
+    border:8px solid #ddd;
+    border-top:8px solid #0d6efd;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+
+/* Navbar */
+
+.navbar{
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.nav-link{
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:yellow !important;
+}
+
+
+/* Hero Section */
+
+.hero{
+    background:linear-gradient(135deg,#0d6efd,#6610f2);
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:bold;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:22px;
+}
+
+
+/* Cards */
+
+.info-card{
+    padding:30px;
+    border:none;
+    text-align:center;
+    border-radius:20px;
+    margin-bottom:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.15);
+    transition:0.4s;
+}
+
+.info-card:hover{
+    transform:translateY(-10px);
+}
+
+.info-card i{
+    color:#0d6efd;
+    margin-bottom:20px;
+}
+
+
+/* Statistics */
+
+.stat-card{
+    padding:40px;
+    text-align:center;
+    border:none;
+    border-radius:20px;
+    margin-bottom:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.stat-card:hover{
+    transform:scale(1.05);
+}
+
+.stat-card h1{
+    color:#0d6efd;
+}
+
+
+/* Forms */
+
+form{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.form-control{
+    border-radius:12px;
+}
+
+button{
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+
+/* AI Summary */
+
+#summary{
+    margin-top:20px;
+}
+
+
+/* Appointment ID */
+
+#appointmentId{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+    color:green;
+}
+
+
+/* Chatbot */
+
+#answer{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+
+/* Testimonials */
+
+.testimonial{
+    padding:25px;
+    border:none;
+    border-radius:20px;
+    text-align:center;
+    margin-bottom:20px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.testimonial:hover{
+    transform:translateY(-8px);
+}
+
+
+/* Footer */
+
+footer{
+    margin-top:70px;
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+
+/* Glass Effect */
+
+.glass{
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+}
+
+
+/* Dark Mode */
+
+.dark{
+    background:#111827;
+    color:white;
+}
+
+.dark form{
+    background:#1f2937;
+}
+
+.dark .card{
+    background:#1f2937;
+    color:white;
+}
+
+.dark #answer{
+    background:#1f2937;
+    color:white;
+}
+
+.dark .form-control{
+    background:#374151;
+    color:white;
+    border:none;
+}
+
+.dark footer{
+    background:#000;
+}
+
+
+/* Scroll Animation */
+
+.info-card,
+.stat-card,
+.testimonial{
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero{
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.stat-card{
+    margin-bottom:20px;
+}
+
+footer{
+    padding:25px;
+}
+
+}
+
+
+/* Toast Notification */
+
+.toast-box{
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:#198754;
+    color:white;
+    padding:15px 25px;
+    border-radius:10px;
+    display:none;
+    z-index:999;
+}
+
+
+/* Hover Buttons */
+
+.btn-primary:hover{
+    background:#084298;
+}
+
+.btn-success:hover{
+    background:#157347;
+}
+
+.btn-warning:hover{
+    background:#ffca2c;
+}
+
+
+/* Smooth Shadows */
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    box-shadow:0 15px 25px rgba(0,0,0,0.2);
+}
+
+
+/* Section Spacing */
+
+section{
+    margin-bottom:70px;
+}

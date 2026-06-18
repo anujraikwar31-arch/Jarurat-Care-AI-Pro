@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jarurat Care AI Pro</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Loader -->
+
+<div id="loader">
+    <div class="spinner"></div>
+    <h3>🚑 Jarurat Care AI Pro</h3>
+</div>
+
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+🚑 Jarurat Care AI Pro
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbar">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse"
+id="navbar">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#home">
+Home
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">
+About
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#stats">
+Statistics
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#patient">
+Patient
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#volunteer">
+Volunteer
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#appointment">
+Appointment
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#chatbot">
+AI Assistant
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+
+<!-- Hero Section -->
+
+<section id="home" class="hero">
+
+<div class="container">
+
+<h1>Smart Healthcare Support Platform</h1>
+
+<p>
+Connecting Patients and Volunteers Through AI
+</p>
+
+<button class="btn btn-light me-3">
+Get Support
+</button>
+
+<button class="btn btn-outline-light">
+Become Volunteer
+</button>
+
+<br><br>
+
+<button class="btn btn-dark"
+onclick="darkMode()">
+
+🌙 Toggle Dark Mode
+
+</button>
+
+</div>
+
+</section>
+
+
+
+<!-- About -->
+
+<section id="about" class="container mt-5">
+
+<h2 class="text-center mb-4">
+About Us
+</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card info-card">
+
+<i class="fa-solid fa-heart-pulse fa-3x"></i>
+
+<h4>Healthcare Support</h4>
+
+<p>
+Helping patients with timely assistance.
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<div class="card info-card">
+
+<i class="fa-solid fa-users fa-3x"></i>
+
+<h4>Volunteers</h4>
+
+<p>
+Building strong communities together.
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<div class="card info-card">
+
+<i class="fa-solid fa-truck-medical fa-3x"></i>
+
+<h4>Emergency Response</h4>
+
+<p>
+Quick support when needed most.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- Statistics -->
+
+<section id="stats" class="container mt-5">
+
+<h2 class="text-center mb-4">
+Statistics
+</h2>
+
+<div class="row">
+
+<div class="col-md-3">
+
+<div class="card stat-card">
+
+<h1 id="patients">0</h1>
+
+<p>Patients</p>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<div class="card stat-card">
+
+<h1 id="volunteers">0</h1>
+
+<p>Volunteers</p>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<div class="card stat-card">
+
+<h1 id="appointments">0</h1>
+
+<p>Appointments</p>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<div class="card stat-card">
+
+<h1 id="requests">0</h1>
+
+<p>Requests</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- Patient Form -->
+
+<section id="patient" class="container mt-5">
+
+<h2>Patient Support Form</h2>
+
+<form id="patientForm">
+
+<input
+type="text"
+id="name"
+class="form-control mb-3"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+id="email"
+class="form-control mb-3"
+placeholder="Email"
+required>
+
+<input
+type="text"
+id="phone"
+class="form-control mb-3"
+placeholder="Phone Number">
+
+<select
+id="category"
+class="form-control mb-3">
+
+<option>Fever</option>
+<option>Headache</option>
+<option>Emergency</option>
+<option>Mental Health</option>
+<option>Pregnancy</option>
+
+</select>
+
+<textarea
+id="issue"
+class="form-control mb-3"
+placeholder="Describe your problem"
+required></textarea>
+
+<button class="btn btn-primary">
+Submit Request
+</button>
+
+</form>
+
+<div id="summary"></div>
+
+</section>
+
+
+
+<!-- Volunteer Form -->
+
+<section id="volunteer"
+class="container mt-5">
+
+<h2>Volunteer Registration</h2>
+
+<form id="volunteerForm">
+
+<input
+type="text"
+id="vname"
+class="form-control mb-3"
+placeholder="Name"
+required>
+
+<input
+type="email"
+class="form-control mb-3"
+placeholder="Email">
+
+<input
+type="text"
+class="form-control mb-3"
+placeholder="Skills">
+
+<input
+type="text"
+class="form-control mb-3"
+placeholder="Availability">
+
+<button class="btn btn-success">
+Register
+</button>
+
+</form>
+
+</section>
+
+
+
+<!-- Appointment -->
+
+<section id="appointment"
+class="container mt-5">
+
+<h2>Book Appointment</h2>
+
+<form id="appointmentForm">
+
+<input
+type="text"
+class="form-control mb-3"
+placeholder="Patient Name">
+
+<input
+type="date"
+class="form-control mb-3">
+
+<input
+type="time"
+class="form-control mb-3">
+
+<select class="form-control mb-3">
+
+<option>Dr. Sharma</option>
+<option>Dr. Mehta</option>
+<option>Dr. Gupta</option>
+
+</select>
+
+<button class="btn btn-warning">
+Book Appointment
+</button>
+
+</form>
+
+<div id="appointmentId"></div>
+
+</section>
+
+
+
+<!-- Chatbot -->
+
+<section id="chatbot"
+class="container mt-5">
+
+<h2>🤖 AI Assistant</h2>
+
+<input
+type="text"
+id="question"
+class="form-control"
+placeholder="Ask your question">
+
+<button
+class="btn btn-dark mt-3"
+onclick="chatbot()">
+
+Ask
+
+</button>
+
+<div class="mt-3">
+
+<h5 id="answer"></h5>
+
+</div>
+
+</section>
+
+
+
+<!-- Testimonials -->
+
+<section class="container mt-5">
+
+<h2 class="text-center mb-4">
+Testimonials
+</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<div class="card testimonial">
+
+⭐⭐⭐⭐⭐
+
+<p>
+"The volunteers were extremely supportive."
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<div class="card testimonial">
+
+⭐⭐⭐⭐⭐
+
+<p>
+"Excellent healthcare guidance and quick response."
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="container mt-5">
+
+<h2 class="text-center">
+📊 Dashboard
+</h2>
+
+<canvas id="myChart"></canvas>
+
+</section>
+
+
+<section class="container mt-5">
+
+<h2>
+📞 Contact Us
+</h2>
+
+<div class="card p-4">
+
+<h5>Email</h5>
+
+<p>
+support@jaruratcare.org
+</p>
+
+<h5>Phone</h5>
+
+<p>
++91 9876543210
+</p>
+
+<h5>Address</h5>
+
+<p>
+Mumbai, India
+</p>
+
+</div>
+
+</section>
+
+
+<!-- Footer -->
+
+<footer>
+
+<h4>Jarurat Care AI Pro</h4>
+
+<p>
+Made with ❤️ for healthcare support.
+</p>
+
+</footer>
+
+
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- Main JS -->
+
+<script src="script.js"></script>
+
+<script src="chatbot.js"></script>
+
+</body>
+</html>
